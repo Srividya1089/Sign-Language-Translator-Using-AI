@@ -15,7 +15,7 @@ Camera-based sign language translators often break down under poor lighting or r
 
 | Initial Prototype | Circuit Soldering & Hardware Integration |
 | :---: | :---: |
-| ![First Prototype](First_prototype.jpeg) | ![Soldering Stage](Soldering.jpeg) |
+| ![First Prototype](First_Prototype.jpeg) | ![Soldering Stage](Soldering.jpeg) |
 
 ## System Architecture
 
