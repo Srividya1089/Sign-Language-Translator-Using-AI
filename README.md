@@ -137,4 +137,4 @@ Camera-based sign language translators struggle with ambient lighting, backgroun
 
 ## Contributors
 - **Gottumukkala Sri Vaishnavi** ([@Sri-Vaishnavi-G](https://github.com/Sri-Vaishnavi-G)) — Hardware interfacing, sensor acquisition, AI pipeline, and documentation
-- **Sri Vidya** ([@Srividya1089](https://github.com/Srividya1089)) — Hardware assembly, soldering, calibration, and system testing
+- **Varikuppala Srividya** ([@Srividya1089](https://github.com/Srividya1089)) — Hardware assembly, soldering, calibration, and system testing
