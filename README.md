@@ -51,8 +51,8 @@ Camera-based sign language translators often break down under poor lighting or r
 
 ## Repository Structure
 
-    sign-language-translator-ai/
-    ├── First_prototype.jpeg   # Early breadboard / proof-of-concept build
+    Sign-Language-Translator-Using-AI/
+    ├── First_Prototype.jpeg   # Early breadboard / proof-of-concept build
     ├── Soldering.jpeg         # Perfboard soldering and wiring stage
     ├── Last_Prototype.jpeg    # Final assembled Smart Glove prototype
     └── README.md              # System architecture, hardware stack, and documentation
